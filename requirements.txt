@@ -1,0 +1,13 @@
+# StudyPadi AI - Requirements for Groq Version
+# Install all: pip install -r requirementstxt
+
+# Core Dependencies
+streamlit>=1.28.0
+groq>=0.4.1
+pypdf>=3.17.0
+edge-tts>=6.1.0
+youtube-transcript-api>=0.6.2
+reportlab>=4.0.0
+
+# Optional but recommended
+python-dotenv>=1.0.0  # For environment variables
